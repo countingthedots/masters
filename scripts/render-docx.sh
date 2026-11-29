@@ -36,9 +36,10 @@ from xml.etree import ElementTree as ET
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.oxml import OxmlElement
-from docx.oxml.ns import qn
+from docx.oxml import OxmlElement, parse_xml
+from docx.oxml.ns import nsdecls, qn
 from docx.shared import Cm, Pt
+from docx.text.run import Run
 
 repo_root = Path(sys.argv[1])
 output = Path(sys.argv[2])
@@ -169,7 +170,15 @@ def convert_docx_markdown(text: str) -> str:
     text = re.sub(r"\\articlecite\{([^{}]+)\}\{([^{}]+)\}", r"\1^[*\2*]", text)
     text = re.sub(r"\\articlefooter\{([^{}]+)\}", r"^[*\1*]", text)
     text = re.sub(r"\\figuretitle\{([^{}]+)\}", r"**\1**", text)
-    text = re.sub(r"\\figuresource\{([^{}]+)\}", r"\1", text)
+    text = re.sub(
+        r"\\figuresource\{((?:[^{}\n]|\\(?:textit|url)\{[^{}\n]+\})+)\}",
+        lambda match: re.sub(
+            r"\\(textit|url)\{([^{}]+)\}",
+            lambda inline: f"*{inline[2]}*" if inline[1] == "textit" else f"<{inline[2]}>",
+            match[1],
+        ),
+        text,
+    )
     text = text.replace(r"\newline", "\n")
     return text
 
@@ -518,18 +527,42 @@ def populate_toc(document_root: ET.Element) -> None:
             ET.SubElement(outer_end_run, w_tag("fldChar")).set(
                 w_tag("fldCharType"), "end"
             )
-    for index, child in enumerate(list(body)):
+    for child in body:
         if child.tag != w_tag("sdt"):
             continue
         gallery = child.find(".//w:docPartGallery", NS)
         if gallery is None or gallery.get(w_tag("val")) != "Table of Contents":
             continue
-        paragraph = ET.Element(w_tag("p"))
-        run = ET.SubElement(paragraph, w_tag("r"))
-        page_break = ET.SubElement(run, w_tag("br"))
-        page_break.set(w_tag("type"), "page")
-        body.insert(index, paragraph)
+        heading = child.find("w:sdtContent/w:p", NS)
+        if heading is not None:
+            properties = ensure_child(heading, "pPr")
+            ensure_child(properties, "pageBreakBefore").set(w_tag("val"), "1")
         return
+
+
+def add_cover_banner(document) -> None:
+    # Use the image and page placement from the official UEP master's template.
+    run = document.paragraphs[0].add_run()
+    picture = run.add_picture(
+        str(repo_root / "assets" / "uep-strona-tytulowa.jpeg"),
+        width=Cm(21),
+        height=Pt(98.2),
+    )
+    inline = picture._inline
+    inline.docPr.set("descr", "Uniwersytet Ekonomiczny w Poznaniu")
+    anchor = parse_xml(f"""
+        <wp:anchor {nsdecls("wp")} distT="0" distB="0" distL="0" distR="0"
+            simplePos="0" relativeHeight="0" behindDoc="1" locked="0"
+            layoutInCell="1" allowOverlap="1">
+          <wp:simplePos x="0" y="0"/>
+          <wp:positionH relativeFrom="page"><wp:posOffset>0</wp:posOffset></wp:positionH>
+          <wp:positionV relativeFrom="page"><wp:posOffset>{Pt(20.85).emu}</wp:posOffset></wp:positionV>
+        </wp:anchor>
+    """)
+    anchor.append(inline.extent)
+    anchor.append(OxmlElement("wp:wrapNone"))
+    anchor.extend(inline)
+    inline.getparent().replace(inline, anchor)
 
 
 def configure_with_python_docx(path: Path) -> None:
@@ -537,11 +570,12 @@ def configure_with_python_docx(path: Path) -> None:
     cover_author, cover_title = document.paragraphs[:2]
     document.core_properties.author = cover_author.text
     document.core_properties.title = cover_title.text
+    styles = {style.style_id: style for style in document.styles}
 
     def style_font(style_id: str, size: float, bold: bool = False) -> None:
-        if style_id not in document.styles:
+        style = styles.get(style_id)
+        if style is None:
             return
-        style = document.styles[style_id]
         style.font.name = UEP_FONT
         style.font.size = Pt(size)
         style.font.bold = bold
@@ -558,9 +592,10 @@ def configure_with_python_docx(path: Path) -> None:
         line_spacing: float = 1.5,
         page_break_before: bool = False,
     ) -> None:
-        if style_id not in document.styles:
+        style = styles.get(style_id)
+        if style is None:
             return
-        paragraph_format = document.styles[style_id].paragraph_format
+        paragraph_format = style.paragraph_format
         paragraph_format.left_indent = Cm(0)
         paragraph_format.right_indent = Cm(0)
         paragraph_format.first_line_indent = (
@@ -572,7 +607,8 @@ def configure_with_python_docx(path: Path) -> None:
         paragraph_format.alignment = alignment
         paragraph_format.page_break_before = page_break_before
 
-    for style_id in ("Normal", "BodyText", "BlockText"):
+    body_styles = ("Normal", "BodyText", "FirstParagraph", "BlockText")
+    for style_id in body_styles:
         style_font(style_id, 12)
         style_paragraph(
             style_id,
@@ -659,7 +695,8 @@ def configure_with_python_docx(path: Path) -> None:
             if previous is not None and previous.tag == qn("w:tbl"):
                 paragraph.paragraph_format.space_before = Pt(6)
                 paragraph.paragraph_format.line_spacing = 1.5
-            for run in paragraph.runs:
+            for element in paragraph._p.xpath(".//w:r"):
+                run = Run(element, paragraph)
                 run.font.name = UEP_FONT
                 run.font.size = Pt(10)
         elif num_pr is not None:
@@ -670,12 +707,14 @@ def configure_with_python_docx(path: Path) -> None:
             paragraph.paragraph_format.space_before = Pt(0)
             paragraph.paragraph_format.space_after = Pt(0)
             paragraph.paragraph_format.line_spacing = 1.5
-        elif style_id in {"Normal", "BodyText", "BlockText"}:
+        elif style_id in body_styles:
             paragraph.paragraph_format.left_indent = Cm(0)
             paragraph.paragraph_format.right_indent = Cm(0)
             paragraph.paragraph_format.first_line_indent = Cm(0.5)
             paragraph.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
             paragraph.paragraph_format.line_spacing = 1.5
+            paragraph.paragraph_format.space_before = Pt(0)
+            paragraph.paragraph_format.space_after = Pt(0)
             if re.match(r"^Tabela \d+ ", paragraph_text):
                 paragraph.paragraph_format.keep_with_next = True
         elif style_id in {"Heading1", "Heading2", "TOCHeading", "TOC1", "TOC2"}:
@@ -752,6 +791,7 @@ def configure_with_python_docx(path: Path) -> None:
         simple_field.append(run)
         paragraph._p.append(simple_field)
 
+    add_cover_banner(document)
     document.save(path)
 
 

@@ -11,7 +11,7 @@ Baltruschat, D., Grek Martin, J. i Mathijs, E. (2016). The reception of The Hobb
 :::
 
 ::: {#ref-bib-3 .csl-entry}
-Bogaert, M., Ballings, M., Van den Poel, D. i Oztekin, A. (2021). Box office sales and social media: A cross-platform comparison of predictive ability and mechanisms. *Decision Support Systems, 147*, Article 113517. <https://doi.org/10.1016/j.dss.2021.113517>
+Bogaert, M., Ballings, M., Van den Poel, D. i Oztekin, A. (2021). [Box office sales and social media: A cross-platform comparison of predictive ability and mechanisms](https://biblio.ugent.be/publication/8695508). *Decision Support Systems, 147*, Article 113517. <https://doi.org/10.1016/j.dss.2021.113517>
 :::
 
 ::: {#ref-bib-4 .csl-entry}
@@ -35,11 +35,11 @@ Fill, C. i Turnbull, S. (2023). *Marketing communications* (9th ed.). Pearson.
 :::
 
 ::: {#ref-bib-9 .csl-entry}
-Hart, A., Kerrigan, F. i vom Lehn, D. (2016). Experiencing film: Subjective personal introspection and popular film consumption. *International Journal of Research in Marketing, 33*(2), 375–391. <https://doi.org/10.1016/j.ijresmar.2015.08.005>
+Hart, A., Kerrigan, F. i vom Lehn, D. (2016). [Experiencing film: Subjective personal introspection and popular film consumption](https://research.birmingham.ac.uk/en/publications/e676e461-3fa0-4fee-9936-9fab802c8c57). *International Journal of Research in Marketing, 33*(2), 375–391. <https://doi.org/10.1016/j.ijresmar.2015.08.005>
 :::
 
 ::: {#ref-bib-10 .csl-entry}
-Karray, S. i Debernitz, L. (2017). The effectiveness of movie trailer advertising. *International Journal of Advertising, 36*(2), 368–392. <https://doi.org/10.1080/02650487.2015.1090521>
+Karray, S. i Debernitz, L. (2017). The effectiveness of movie trailer advertising. *International Journal of Advertising, 36*(2), 368–392. [Odsyłacze według numeracji manuskryptu.] <https://doi.org/10.1080/02650487.2015.1090521>
 :::
 
 ::: {#ref-bib-11 .csl-entry}
@@ -58,16 +58,12 @@ Kerrigan, F. i Yalkin, C. (2009). *Revisiting the role of critical reviews in fi
 Kim, J. M., Park, K. K.-c. i Mariani, M. M. (2023). Do online review readers react differently when exposed to credible versus fake online reviews? *Journal of Business Research, 154*, Article 113377. <https://doi.org/10.1016/j.jbusres.2022.113377>
 :::
 
-::: {#ref-bib-15 .csl-entry}
-Kimmel, K. i Słowik, A. (2026). *How reviewing on Letterboxd transforms movie consumption experiences* [Praca magisterska, University of Gothenburg].
-:::
-
 ::: {#ref-bib-16 .csl-entry}
 Kotler, P., Keller, K. L. i Chernev, A. (2022). *Marketing management* (16th global ed.). Pearson.
 :::
 
 ::: {#ref-bib-17 .csl-entry}
-Lam, C. i Raphael, J. (2018). X-Men bromance: Film, audience and promotion. *Celebrity Studies, 9*(3), 355–374. <https://doi.org/10.1080/19392397.2018.1426026>
+Lam, C. i Raphael, J. (2018). X-Men bromance: Film, audience and promotion. *Celebrity Studies, 9*(3), 355–374. [Odsyłacze według numeracji wersji autorskiej.] <https://doi.org/10.1080/19392397.2018.1426026>
 :::
 
 ::: {#ref-bib-18 .csl-entry}
@@ -95,7 +91,7 @@ Munsch, A. (2021). Millennial and generation Z digital marketing communication a
 :::
 
 ::: {#ref-bib-24 .csl-entry}
-Oh, C., Roumani, Y., Nwankpa, J. K. i Hu, H.-F. (2017). Beyond likes and tweets: Consumer engagement behavior and movie box office in social media. *Information & Management, 54*(1), 25–37. <https://doi.org/10.1016/j.im.2016.03.004>
+Oh, C., Roumani, Y., Nwankpa, J. K. i Hu, H.-F. (2017). Beyond likes and tweets: Consumer engagement behavior and movie box office in social media. *Information & Management, 54*(1), 25–37. [Odsyłacze według kolejności stron manuskryptu.] <https://doi.org/10.1016/j.im.2016.03.004>
 :::
 
 ::: {#ref-bib-25 .csl-entry}
@@ -103,7 +99,7 @@ Rahaman, M. A., Hassan, H. M. K., Asheq, A. A. i Islam, K. M. A. (2022). The int
 :::
 
 ::: {#ref-bib-26 .csl-entry}
-Schivinski, B. i Dabrowski, D. (2015). The impact of brand communication on brand equity through Facebook. *Journal of Research in Interactive Marketing, 9*(1), 31–53. <https://doi.org/10.1108/JRIM-02-2014-0007>
+Schivinski, B. i Dabrowski, D. (2015). [The impact of brand communication on brand equity through Facebook](https://ntu-repository.worktribe.com/output/586447). *Journal of Research in Interactive Marketing, 9*(1), 31–53. <https://doi.org/10.1108/JRIM-02-2014-0007>
 :::
 
 ::: {#ref-bib-27 .csl-entry}
@@ -115,7 +111,7 @@ Shifman, L. (2014). *Memes in digital culture*. MIT Press.
 :::
 
 ::: {#ref-bib-29 .csl-entry}
-Smith, R. K. i Du, K. (2026). Authenticity as fact or feeling: A dual-process framework of consumer authenticity judgments. *Journal of Consumer Psychology, 36*(3), 380–398. <https://doi.org/10.1002/jcpy.70030>
+Smith, R. K. i Du, K. (2026). Authenticity as fact or feeling: A dual-process framework of consumer authenticity judgments. *Journal of Consumer Psychology, 36*(3), 380–398. [Odsyłacze według numeracji artykułu opublikowanego 25 maja 2026 r.] <https://doi.org/10.1002/jcpy.70030>
 :::
 
 ::: {#ref-bib-30 .csl-entry}
@@ -123,7 +119,7 @@ Solomons, D., Kliphuis, T. i Wadley, M. (2022). *eMarketing: The essential guide
 :::
 
 ::: {#ref-bib-31 .csl-entry}
-Tefertiller, A. C., Maxwell, L. C. i Morris, D. L., II. (2020). Social media goes to the movies: Fear of missing out, social capital, and social motivations of cinema attendance. *Mass Communication and Society, 23*(3), 378–399. <https://doi.org/10.1080/15205436.2019.1653468>
+Tefertiller, A. C., Maxwell, L. C. i Morris, D. L., II. (2020). [Social media goes to the movies: Fear of missing out, social capital, and social motivations of cinema attendance](https://aquila.usm.edu/fac_pubs/16622/). *Mass Communication and Society, 23*(3), 378–399. <https://doi.org/10.1080/15205436.2019.1653468>
 :::
 
 ::: {#ref-bib-32 .csl-entry}

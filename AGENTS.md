@@ -37,6 +37,11 @@ W tym miejscu przygotowujemy:
 - przy zmianie tematu wyraźnie sygnalizować przejście i wyjaśniać związek kolejnego zagadnienia z dotychczasowym wywodem. Czytelnik bez przygotowania marketingowego powinien rozumieć, dlaczego pojawia się nowe pojęcie lub model. Unikać układu przypominającego konspekt, w którym kolejne definicje i tematy następują po sobie bez powiązania
 - ograniczać zdania dopowiadające, co należy od czego odróżnić, oraz zastrzeżenia o możliwych błędnych interpretacjach. Zachowywać je, gdy są potrzebne do zrozumienia pojęcia, zakresu badania lub ograniczeń wnioskowania
 - traktować redakcję użytkowniczki jako wzorzec preferowanego sposobu wyrażania myśli. Zachowywać jej sens i bezpośredniość, korygując gramatykę, pisownię oraz ewentualne nieścisłości merytoryczne
+- w rozdziale teoretycznym przedstawiać ustalenia literatury oraz syntezę tych ustaleń. Unikać zwrotów „przyjrzyjmy się” i „moim zdaniem”, osobistych doświadczeń oraz ocen. Własne oceny formułować we wnioskach z badania
+- przy autorskiej syntezie wskazać, z jakich źródeł pochodzą pojęcia lub kryteria oraz na czym polega wkład autorki, np. zastosowanie kryteriów do wyboru filmu i planowania seansu
+- opisywać wyniki badań językiem zrozumiałym dla osoby spoza dziedziny. Podać, co badacze porównali, co mierzyli i jaki związek zaobserwowali. Przedstawić zakres wnioskowania wynikający z metody badania
+- stosować „narzędzie” lub „instrument” na określenie środka komunikacji, np. zwiastuna lub recenzji. „Forma” lub „format” określa sposób przedstawienia treści, np. tekst, grafikę lub nagranie. Oddzielać oba pojęcia od kanału publikacji
+- szczegółowe opisy kampanii filmowych umieszczać w podrozdziale 2.3. W podrozdziale 1.2 wyjaśniać, jak zmieniały się narzędzia i sposoby dotarcia do widza
 - preferować minimalne i czytelne zmiany w istniejących plikach
 - przygotowywać pliki tak, aby dało się je kompilować przez `pandoc` i `tectonic`
 - do programowej edycji i manipulacji tekstem/PDF-ami używaj `uv` i instaluj potrzebne biblioteki
@@ -49,11 +54,14 @@ W tym miejscu przygotowujemy:
 - po usunięciu nagłówków pomocniczych zachowywać logiczny tok wywodu. W razie potrzeby dodawać krótkie zdania łączące sąsiednie akapity
 - kwerenda literatury, notatki badawcze, materiały robocze oraz `00-wstep.md` nie należą do głównego dokumentu i nie mogą być dodawane do `scripts/thesis-sources.txt`
 - główny dokument renderować wyłącznie ze źródeł wymienionych w `scripts/thesis-sources.txt`
-- podpis rysunku umieszczać pod rysunkiem, pogrubioną czcionką 12 pkt, bez kropki końcowej. Informację o źródle umieszczać niżej, zwykłą czcionką 10 pkt
+- podpis rysunku umieszczać pod rysunkiem, pogrubioną czcionką 12 pkt, bez kropki końcowej. Informację o źródle umieszczać pod rysunkiem lub tabelą, zwykłą czcionką 10 pkt, i kończyć kropką. Dla wykorzystanej publikacji podawać pełny opis bibliograficzny, w tym tytuł i wydawcę książki lub dane czasopisma oraz strony, na których oparto obiekt
 - komunikaty commitów pisać po angielsku
 
 ## Zasady dotyczące źródeł
 
+- nie cytować innych prac magisterskich
+- stosować [zasady UEP dotyczące odsyłaczy](https://ue.poznan.pl/pobierz/elpCUF1aU1FQWA/). Przy dwóch autorach łączyć oba nazwiska spójnikiem „i”. Przy trzech lub większej liczbie autorów od pierwszego przywołania podawać nazwisko pierwszego i skrót „i in.”, z wyjątkiem przypadków wymagających rozróżnienia odsyłaczy
+- umieszczać odsyłacz przy twierdzeniu zaczerpniętym z literatury, także przy pierwszym wprowadzeniu modelu. Podawać rok, a przy cytacie i parafrazie również stronę lub zakres stron. Tytuł publikacji podawać w bibliografii i w pełnym zapisie źródła pod obiektem. W tekście stosować tytuł w odsyłaczu, gdy źródło nie ma wskazanego autora
 - w pracy cytować wyłącznie źródła, których wykorzystywany pełny tekst jest po polsku lub angielsku. Angielski abstrakt lub streszczenie źródła w innym języku nie spełnia tego warunku
 
 - dla tabel przeglądu literatury preferować artykuły z ostatnich 10 lat
@@ -76,6 +84,8 @@ W tym miejscu przygotowujemy:
 - w materiałach roboczych stosować przejrzyste nagłówki i krótkie sekcje pomocnicze. W plikach rozdziałów zachowywać zasady nagłówków określone w sekcji „Zasady redakcyjne pracy”
 - dbać o dobry stan tabel w finalnym PDF. Utrzymuj właściwe szerokości kolumn i poprawne łamanie treści. Usuwaj ostrzeżenia typu `Overfull \hbox` gdy da się je usunąć sensowną redakcją układu lub treści
 - zachowywać standard UEP w obu eksportach: format A4, margines górny i dolny 2,5 cm, lewy 3 cm, prawy 2 cm, Carlito lub Calibri 12 pkt, interlinia 1,5, wcięcie pierwszego wiersza 0,5 cm i justowanie
+- stronę tytułową składać według [wzoru UEP dla pracy magisterskiej](https://ue.poznan.pl/studenci/informacje-dla-studentow-konczacych-studia/), z jego układem i wielkością pisma
+- między zwykłymi akapitami stosować odstęp 0 pkt przed i po. Odstęp pionowy może występować wokół rysunków, tabel i tytułów podrozdziałów
 
 ## Styl diagramów
 

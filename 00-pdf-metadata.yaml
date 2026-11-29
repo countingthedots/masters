@@ -16,6 +16,7 @@ fontsize: 12pt
 linestretch: 1.5
 header-includes: |
   \usepackage{indentfirst}
+  \usepackage{eso-pic}
   \usepackage[ragged]{footmisc}
   \clubpenalty=10000
   \widowpenalty=10000
@@ -35,7 +36,7 @@ header-includes: |
     {\normalfont\normalsize\bfseries}}
   \makeatother
   \newcommand{\figuretitle}[1]{\par{\centering\fontsize{12}{14}\selectfont\bfseries #1\par}}
-  \newcommand{\figuresource}[1]{\par{\raggedright\fontsize{10}{12}\selectfont\noindent #1\par}}
+  \newcommand{\figuresource}[1]{\par{\setstretch{1}\raggedright\fontsize{10}{12}\selectfont\noindent #1\par}}
   \newcommand{\figurestart}{\par\noindent\begin{minipage}{\linewidth}\setlength{\parindent}{0pt}\centering}
-  \newcommand{\figureend}{\end{minipage}\par}
+  \newcommand{\figureend}{\end{minipage}\par\addvspace{0.5\baselineskip}}
 ---
