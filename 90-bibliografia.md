@@ -2,6 +2,10 @@
 
 :::: {#refs .references .csl-bib-body .hanging-indent entry-spacing="0"}
 
+::: {#ref-bib-adamczak-orankiewicz-2026 .csl-entry}
+Adamczak, M. i Orankiewicz, A. (2026). Kontrreformacja? Modele dystrybucji filmowej w Polsce w pierwszych latach postpandemicznych. *Images. The International Journal of European Film, Performing Arts and Audiovisual Communication, 40*(49), 7–23. <https://doi.org/10.14746/i.2026.40.49.1>
+:::
+
 ::: {#ref-bib-1 .csl-entry}
 Albrecht, M. G., Green, M. i Hoffman, L. (2023). *Principles of marketing*. OpenStax. <https://openstax.org/details/books/principles-marketing>
 :::
@@ -10,8 +14,16 @@ Albrecht, M. G., Green, M. i Hoffman, L. (2023). *Principles of marketing*. Open
 Baltruschat, D., Grek Martin, J. i Mathijs, E. (2016). The reception of The Hobbit in Canada: Does fantasy need technology? *Participations: Journal of Audience & Reception Studies, 13*(2), 175–197. <https://www.participations.org/13-02-10-baltruschat.pdf>
 :::
 
+::: {#ref-bib-bartosiewicz-orankiewicz-2019 .csl-entry}
+Bartosiewicz, A. i Orankiewicz, A. (2019). Współczesny rynek dystrybucji kinowej w Polsce. *Kwartalnik Filmowy*, (108), 232–242. <https://doi.org/10.36744/kf.197>
+:::
+
 ::: {#ref-bib-3 .csl-entry}
 Bogaert, M., Ballings, M., Van den Poel, D. i Oztekin, A. (2021). [Box office sales and social media: A cross-platform comparison of predictive ability and mechanisms](https://biblio.ugent.be/publication/8695508). *Decision Support Systems, 147*, Article 113517. <https://doi.org/10.1016/j.dss.2021.113517>
+:::
+
+::: {#ref-bib-boxoffice-2026 .csl-entry}
+Boxoffice.pl. (2026). Box office styczeń–grudzień 2025 [Zestawienie]. *Magazyn Filmowy*, (174), 83. <https://www.sfp.org.pl/magazyn_filmowy%2C172.MF_02_2026_www.pdf#page=44>
 :::
 
 ::: {#ref-bib-4 .csl-entry}
@@ -32,6 +44,22 @@ Ducoffe, R. H. (1996). Advertising value and advertising on the Web. *Journal of
 
 ::: {#ref-bib-8 .csl-entry}
 Fill, C. i Turnbull, S. (2023). *Marketing communications* (9th ed.). Pearson.
+:::
+
+::: {#ref-bib-gus-2020 .csl-entry}
+Główny Urząd Statystyczny. (2020). *Kinematografia w 2019 r.* [Informacja sygnalna]. <https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5493/22/1/1/kinematografia_w_2019_r.pdf>
+:::
+
+::: {#ref-bib-gus-2021 .csl-entry}
+Główny Urząd Statystyczny. (2021). *Kinematografia w 2020 r.* [Informacja sygnalna]. <https://publikacje.new.stat.gov.pl/portal-publikacje/kinematografia-w-2020-roku>
+:::
+
+::: {#ref-bib-gus-2023 .csl-entry}
+Główny Urząd Statystyczny. (2023). *Kinematografia w 2022 r.* [Informacja sygnalna]. <https://publikacje.new.stat.gov.pl/portal-publikacje/kinematografia-w-2022-roku>
+:::
+
+::: {#ref-bib-gus-us-2026 .csl-entry}
+Główny Urząd Statystyczny i Urząd Statystyczny w Krakowie. (2026). *Kultura i dziedzictwo narodowe w 2025 r.* <https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/kultura/kultura-i-dziedzictwo-narodowe-w-2025-r-,2,23.html>
 :::
 
 ::: {#ref-bib-9 .csl-entry}
@@ -118,12 +146,20 @@ Smith, R. K. i Du, K. (2026). Authenticity as fact or feeling: A dual-process fr
 Solomons, D., Kliphuis, T. i Wadley, M. (2022). *eMarketing: The essential guide to marketing in a digital world* (7th ed.). Red & Yellow Creative School of Business.
 :::
 
+::: {#ref-bib-spor-2026 .csl-entry}
+Spór, K. (2026). Dom dobry najpopularniejszym polskim filmem 2025 roku. *Magazyn Filmowy*, (174), 80–81. <https://www.sfp.org.pl/magazyn_filmowy%2C172.MF_02_2026_www.pdf>
+:::
+
 ::: {#ref-bib-31 .csl-entry}
 Tefertiller, A. C., Maxwell, L. C. i Morris, D. L., II. (2020). [Social media goes to the movies: Fear of missing out, social capital, and social motivations of cinema attendance](https://aquila.usm.edu/fac_pubs/16622/). *Mass Communication and Society, 23*(3), 378–399. <https://doi.org/10.1080/15205436.2019.1653468>
 :::
 
 ::: {#ref-bib-32 .csl-entry}
 Walden, K. L. (2023). 404: file not found web archives and the challenges of preserving digital film promotion. *Historical Journal of Film, Radio and Television, 43*(1), 184–208. <https://doi.org/10.1080/01439685.2022.2096309>
+:::
+
+::: {#ref-bib-wlodek-stelmach-2026 .csl-entry}
+Włodek, P. i Stelmach, M. (2026). Rynek klasyki. Praktyki i dyskursy obiegu repremier filmowych w Polsce. *Kwartalnik Filmowy*, (135), 6–34. <https://doi.org/10.36744/kf.4988>
 :::
 
 ::::
