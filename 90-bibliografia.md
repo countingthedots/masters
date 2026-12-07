@@ -23,7 +23,7 @@ Bogaert, M., Ballings, M., Van den Poel, D. i Oztekin, A. (2021). [Box office sa
 :::
 
 ::: {#ref-bib-boxoffice-2026 .csl-entry}
-Boxoffice.pl. (2026). Box office styczeń–grudzień 2025 [Zestawienie]. *Magazyn Filmowy*, (174), 83. <https://www.sfp.org.pl/magazyn_filmowy%2C172.MF_02_2026_www.pdf#page=44>
+Boxoffice.pl. (2026). Box office styczeń–grudzień 2025 [Zestawienie]. *Magazyn Filmowy*, (174), 84–85. <https://www.sfp.org.pl/magazyn_filmowy%2C172.MF_02_2026_www.pdf#page=44>
 :::
 
 ::: {#ref-bib-4 .csl-entry}
@@ -54,8 +54,8 @@ Główny Urząd Statystyczny. (2020). *Kinematografia w 2019 r.* [Informacja syg
 Główny Urząd Statystyczny. (2021). *Kinematografia w 2020 r.* [Informacja sygnalna]. <https://publikacje.new.stat.gov.pl/portal-publikacje/kinematografia-w-2020-roku>
 :::
 
-::: {#ref-bib-gus-2023 .csl-entry}
-Główny Urząd Statystyczny. (2023). *Kinematografia w 2022 r.* [Informacja sygnalna]. <https://publikacje.new.stat.gov.pl/portal-publikacje/kinematografia-w-2022-roku>
+::: {#ref-bib-gus-us-2025 .csl-entry}
+Główny Urząd Statystyczny i Urząd Statystyczny w Krakowie. (2025). *Uczestnictwo ludności w kulturze w 2024 r.* <https://stat.gov.pl/en/topics/culture-tourism-sport/culture/participation-in-culture-in-2024,2,3.html>
 :::
 
 ::: {#ref-bib-gus-us-2026 .csl-entry}
