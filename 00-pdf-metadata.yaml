@@ -37,6 +37,6 @@ header-includes: |
   \makeatother
   \newcommand{\figuretitle}[1]{\par{\centering\fontsize{12}{14}\selectfont\bfseries #1\par}}
   \newcommand{\figuresource}[1]{\par{\setstretch{1}\raggedright\fontsize{10}{12}\selectfont\noindent #1\par}}
-  \newcommand{\figurestart}{\par\noindent\begin{minipage}{\linewidth}\setlength{\parindent}{0pt}\centering}
+  \newcommand{\figurestart}{\par\addvspace{0.5\baselineskip}\noindent\begin{minipage}{\linewidth}\setlength{\parindent}{0pt}\centering}
   \newcommand{\figureend}{\end{minipage}\par\addvspace{0.5\baselineskip}}
 ---
