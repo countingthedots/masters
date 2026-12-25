@@ -6,6 +6,10 @@
 Adamczak, M. i Orankiewicz, A. (2026). Kontrreformacja? Modele dystrybucji filmowej w Polsce w pierwszych latach postpandemicznych. *Images. The International Journal of European Film, Performing Arts and Audiovisual Communication, 40*(49), 7–23. <https://doi.org/10.14746/i.2026.40.49.1>
 :::
 
+::: {#ref-bib-agora-2026 .csl-entry}
+Agora. (2026). *Sprawozdanie Zarządu z działalności Grupy Agora S.A. za rok 2025*. <https://www.bankier.pl/wiadomosc/AGORA-Wyniki-finansowe-SRR-2025-9101364.html>
+:::
+
 ::: {#ref-bib-1 .csl-entry}
 Albrecht, M. G., Green, M. i Hoffman, L. (2023). *Principles of marketing*. OpenStax. <https://openstax.org/details/books/principles-marketing>
 :::
