@@ -150,10 +150,6 @@ Smith, R. K. i Du, K. (2026). Authenticity as fact or feeling: A dual-process fr
 Solomons, D., Kliphuis, T. i Wadley, M. (2022). *eMarketing: The essential guide to marketing in a digital world* (7th ed.). Red & Yellow Creative School of Business.
 :::
 
-::: {#ref-bib-spor-2026 .csl-entry}
-Spór, K. (2026). Dom dobry najpopularniejszym polskim filmem 2025 roku. *Magazyn Filmowy*, (174), 80–81. <https://www.sfp.org.pl/magazyn_filmowy%2C172.MF_02_2026_www.pdf>
-:::
-
 ::: {#ref-bib-31 .csl-entry}
 Tefertiller, A. C., Maxwell, L. C. i Morris, D. L., II. (2020). [Social media goes to the movies: Fear of missing out, social capital, and social motivations of cinema attendance](https://aquila.usm.edu/fac_pubs/16622/). *Mass Communication and Society, 23*(3), 378–399. <https://doi.org/10.1080/15205436.2019.1653468>
 :::
