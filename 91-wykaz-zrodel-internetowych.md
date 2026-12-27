@@ -26,6 +26,10 @@ Kino Muza. (b.d.-c). *Przyzwoicie tanie czwartki*. Pobrane 27 grudnia 2026 z <ht
 Kino Muza. (b.d.-d). *Senior w Muzie*. Pobrane 27 grudnia 2026 z <https://www.kinomuza.pl/cycle/senior-w-muzie/>
 :::
 
+::: {#ref-web-maksimczyk-2026 .csl-entry}
+Maksimczyk, P. (2026, 2 grudnia). Kevin sam w… kinie? Świąteczny mini maraton już za moment! *HDTVPolska*. <https://hdtvpolska.com/kevin-sam-w-kinie-swiateczny-mini-maraton-juz-za-moment/>
+:::
+
 ::: {#ref-web-4 .csl-entry}
 Nielsen. (2019, marzec). *Red carpet repost: Award shows are big winners on social media*. <https://www.nielsen.com/insights/2019/red-carpet-repost-award-shows-are-big-winners-on-social-media/>
 :::
