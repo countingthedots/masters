@@ -10,6 +10,14 @@ Garrand, D. (2019, 28 lutego). Lady Gaga sets the record straight on rumors of r
 KABC. (2019, 27 lutego). *‘A Star Is Born’ encore edition coming to theaters with 12 minutes of new footage*. ABC7. <https://abc7.com/amp/post/a-star-is-born-encore-coming-to-theaters-with-new-footage/5159652/>
 :::
 
+::: {#ref-web-kino-muza-dkf .csl-entry}
+Kino Muza. (b.d.-a). *DKF Kamera*. Pobrane 27 grudnia 2026 z <https://www.kinomuza.pl/cycle/dkf-kamera/>
+:::
+
+::: {#ref-web-kino-muza-senior .csl-entry}
+Kino Muza. (b.d.-b). *Senior w Muzie*. Pobrane 27 grudnia 2026 z <https://www.kinomuza.pl/cycle/senior-w-muzie/>
+:::
+
 ::: {#ref-web-4 .csl-entry}
 Nielsen. (2019, marzec). *Red carpet repost: Award shows are big winners on social media*. <https://www.nielsen.com/insights/2019/red-carpet-repost-award-shows-are-big-winners-on-social-media/>
 :::
