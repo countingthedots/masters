@@ -30,6 +30,14 @@ Bogaert, M., Ballings, M., Van den Poel, D. i Oztekin, A. (2021). [Box office sa
 Boxoffice.pl. (2026). Box office styczeń–grudzień 2025 [Zestawienie]. *Magazyn Filmowy*, (174), 84–85. <https://www.sfp.org.pl/magazyn_filmowy%2C172.MF_02_2026_www.pdf#page=44>
 :::
 
+::: {#ref-bib-bifa-2019 .csl-entry}
+British Independent Film Awards. (2019). *Under 30s and film: Attitudes, behaviours and profiles of young independent film audiences* [Raport z badania]. BIFA; The Audience Agency. <https://storage.googleapis.com/bifa-film/web/2019/08/BIFA_research-doc_developed_v14.pdf>
+:::
+
+::: {#ref-bib-cbos-2026 .csl-entry}
+Centrum Badania Opinii Społecznej. (2026). *Jak korzystamy z mediów społecznościowych?* (Komunikat z badań nr 86/2026). <https://www.cbos.pl/SPISKOM.POL/2026/K_086_26.PDF>
+:::
+
 ::: {#ref-bib-4 .csl-entry}
 Chaffey, D. i Ellis-Chadwick, F. (2022). *Digital marketing* (8th ed.). Pearson.
 :::
@@ -42,8 +50,16 @@ Dabrovolskas, A. (2024). Film marketing and brand continuity: The case of “Red
 Dalpra, L. (2025). Experience goods, reinforcement learning, and social networks. *Journal of Economic Interaction and Coordination, 20*(4), 1021–1043. <https://doi.org/10.1007/s11403-025-00447-1>
 :::
 
+::: {#ref-bib-dabrowski-2022 .csl-entry}
+Dąbrowski, L. S. i Środa-Murawska, S. (2022). Globalised and culturally homogenised? How Generation Z in Poland spends their free time. *Leisure Studies, 41*(2), 164–179. <https://doi.org/10.1080/02614367.2021.1975800>
+:::
+
 ::: {#ref-bib-7 .csl-entry}
 Ducoffe, R. H. (1996). Advertising value and advertising on the Web. *Journal of Advertising Research, 36*(5), 21–35. <https://doi.org/10.1080/00218499.1996.12466626>
+:::
+
+::: {#ref-bib-fandango-2026 .csl-entry}
+Fandango. (2026). *Generational shifts: Who is driving the future of theatrical? Moviegoing trends & insights study*. <https://images.fandango.com/cms/assets/059f1eb0-2ef7-11f1-a906-330e7fc438d4--fan-moviegoingstudy-digital-final-3.pdf>
 :::
 
 ::: {#ref-bib-8 .csl-entry}
@@ -68,6 +84,10 @@ Główny Urząd Statystyczny i Urząd Statystyczny w Krakowie. (2026). *Kultura 
 
 ::: {#ref-bib-9 .csl-entry}
 Hart, A., Kerrigan, F. i vom Lehn, D. (2016). [Experiencing film: Subjective personal introspection and popular film consumption](https://research.birmingham.ac.uk/en/publications/e676e461-3fa0-4fee-9936-9fab802c8c57). *International Journal of Research in Marketing, 33*(2), 375–391. <https://doi.org/10.1016/j.ijresmar.2015.08.005>
+:::
+
+::: {#ref-bib-iab-2026 .csl-entry}
+IAB Polska. (2026). *Polacy w social mediach: Raport z badania*. <https://www.iab.org.pl/wp-content/uploads/2026/01/Raport-Polacy-w-social-mediach_IAB_Polska_2026.pdf>
 :::
 
 ::: {#ref-bib-10 .csl-entry}
@@ -126,8 +146,16 @@ Munsch, A. (2021). Millennial and generation Z digital marketing communication a
 Oh, C., Roumani, Y., Nwankpa, J. K. i Hu, H.-F. (2017). Beyond likes and tweets: Consumer engagement behavior and movie box office in social media. *Information & Management, 54*(1), 25–37. [Odsyłacze według kolejności stron manuskryptu.] <https://doi.org/10.1016/j.im.2016.03.004>
 :::
 
+::: {#ref-bib-pisf-2026 .csl-entry}
+Polski Instytut Sztuki Filmowej. (2026). *Segmentacja widzów kina: Raport z 10. fali badania ilościowego. Część 1: Kontakt z kulturą*. <https://pisf.pl/wp-content/uploads/2026/12/PISF_Segmentacja_Q10_KONTAKT-Z-KULTURA.pdf>
+:::
+
 ::: {#ref-bib-25 .csl-entry}
 Rahaman, M. A., Hassan, H. M. K., Asheq, A. A. i Islam, K. M. A. (2022). The interplay between eWOM information and purchase intention on social media: Through the lens of IAM and TAM theory. *PLOS ONE, 17*(9), Article e0272926. <https://doi.org/10.1371/journal.pone.0272926>
+:::
+
+::: {#ref-bib-ramadhiansyah-2026 .csl-entry}
+Ramadhiansyah, D., Arganata, D. J. i Sembada, D. A. (2026). From ratings to discourse: Gen Z and film evaluation on rating platforms in Indonesia. *Jurnal Desain, 13*(3), 857–881. <https://doi.org/10.30998/jd.v13i3.2841>
 :::
 
 ::: {#ref-bib-26 .csl-entry}

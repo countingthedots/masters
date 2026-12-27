@@ -3,5 +3,6 @@
 01-03-rola-mediow-spolecznosciowych-w-kreowaniu-autentycznosci-i-wiarygodnosci.md
 01-04-formy-promocji-filmow-w-mediach-spolecznosciowych-i-kryteria-ich-oceny.md
 02-01-rynek-kin-i-filmow-kinowych-w-polsce.md
+02-02-pokolenie-z-zachowania-medialne-i-postawy-wobec-produkcji-kinowych.md
 90-bibliografia.md
 91-wykaz-zrodel-internetowych.md

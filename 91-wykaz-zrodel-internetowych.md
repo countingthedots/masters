@@ -30,6 +30,10 @@ Kino Muza. (b.d.-d). *Senior w Muzie*. Pobrane 27 grudnia 2026 z <https://www.ki
 Maksimczyk, P. (2026, 2 grudnia). Kevin sam w… kinie? Świąteczny mini maraton już za moment! *HDTVPolska*. <https://hdtvpolska.com/kevin-sam-w-kinie-swiateczny-mini-maraton-juz-za-moment/>
 :::
 
+::: {#ref-web-mdag-2025 .csl-entry}
+Millennium Docs Against Gravity. (2025). *Nowe spojrzenie na kino: Badanie na temat kultury, współczesnych widzów i konsumpcji filmów*. Pobrane 27 grudnia 2026 z <https://archiwum2025.mdag.pl/pl/ogladaj-online/22/aktualnosci/nowe-spojrzenie-na-kino-badanie-na-temat-kultury-wspolczesnych-widzow-i-konsumpcji-filmow>
+:::
+
 ::: {#ref-web-4 .csl-entry}
 Nielsen. (2019, marzec). *Red carpet repost: Award shows are big winners on social media*. <https://www.nielsen.com/insights/2019/red-carpet-repost-award-shows-are-big-winners-on-social-media/>
 :::
