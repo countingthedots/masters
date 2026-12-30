@@ -1,6 +1,6 @@
 # 2.2. Pokolenie Z: zachowania medialne i postawy wobec produkcji kinowych
 
-Jeszcze niedawno, aby zobaczyć nowy film, trzeba było pójść do kina, poczekać na emisję w telewizji albo wypożyczyć kasetę lub płytę. Wielu dzisiejszych nastolatków może znać takie czasy głównie z opowieści rodziców. Film da się teraz włączyć w telefonie, w drodze na uczelnię albo wieczorem w łóżku, a o premierze dowiedzieć się z krótkiego nagrania, zanim zobaczy się plakat przed kinem.
+Sposób oglądania filmów zależy między innymi od tego, z jakimi mediami dorastał widz. Dla starszych pokoleń były to przede wszystkim kino i telewizja, a młodsze mają do dyspozycji także platformy streamingowe i media społecznościowe. Aby zrozumieć, co może zachęcić młodych do wizyty w kinie, trzeba więc najpierw przyjrzeć się temu, jak na co dzień korzystają z mediów.
 
 Jak piszą Dąbrowski i Środa-Murawska (2022, s. 166–167), pokolenie Z dorastało z internetem i smartfonem od najmłodszych lat, a silne przywiązanie do nowych technologii to cecha, którą badacze najczęściej wskazują, gdy porównują je ze starszymi pokoleniami. Wpływa ona także na czas wolny: telewizja oznacza dla tych osób przede wszystkim platformy, na których można włączyć dowolny program o dowolnej porze. Kino działa inaczej. Trzeba do niego dojechać, zdążyć na określoną godzinę, kupić bilet i na czas filmu odłożyć telefon. Dla widza przyzwyczajonego do tego, że film jest zawsze pod ręką, wyjście do kina może więc być osobną decyzją, do której potrzebuje dobrego powodu.
 
