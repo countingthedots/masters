@@ -6,32 +6,7 @@ W tej pracy do pokolenia Z zalicza się osoby urodzone od 1997 r. (Pew Research 
 
 Wpływa to także na sposób oglądania: zamiast programu telewizyjnego o stałej porze młodzi wybierają przede wszystkim platformy, na których mogą włączyć dowolny tytuł w dowolnej chwili (Dąbrowski i Środa-Murawska, 2022, s. 167). Kino działa inaczej. Trzeba do niego dojechać, zdążyć na określoną godzinę, kupić bilet i na czas filmu odłożyć telefon. Wymaga więc więcej wysiłku niż film włączony w domu, dlatego młody widz może potrzebować dobrego powodu, aby je wybrać. Znaczenie ma także wiek. W brytyjskim badaniu osób w wieku 16–29 lat, które przeprowadzono dla British Independent Film Awards (BIFA), do kina najczęściej chodzili najmłodsi, czyli widzowie w wieku 16–19 lat. Osoby po dwudziestce bywały w nim rzadziej, a wiele zależało od tego, jak bardzo interesowały się filmem. Miłośnicy kina oglądali filmy przy każdej okazji, zarówno na dużym ekranie, jak i w domu, a pozostali wybierali się do kina głównie na szczególne okazje i wyjątkowe tytuły (BIFA, 2019, s. 4, 52–53).
 
-Wspólną cechą młodych pozostaje codzienna obecność w sieci. Z internetu korzystają w Polsce praktycznie wszyscy młodzi i prawie każdy robi to codziennie (GUS i Urząd Statystyczny w Krakowie, 2025, s. 46). Niemal równie powszechne są wśród nich media społecznościowe. W czerwcu 2026 r. korzystało z nich 97% osób w wieku 18–24 lat, podczas gdy wśród wszystkich dorosłych 63% (Centrum Badania Opinii Społecznej [CBOS], 2026, s. 1–2). Wielu młodych spędza w nich kilka godzin dziennie (CBOS, 2026, s. 15). Najpopularniejszym serwisem jest wśród nich YouTube, ale od ogółu użytkowników najbardziej odróżnia ich to, jak często wybierają Instagram i TikTok (tabela 4).
-
-\figurestart
-
-\figuretitle{Tabela 4. Wybrane media społecznościowe, z których korzystają osoby w wieku 18–24 lat i ogół użytkowników w 2026 r.}
-
-\vspace{4pt}
-\fontsize{10}{12}\selectfont
-\setlength{\tabcolsep}{0pt}
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{10pt}}>{\raggedleft\arraybackslash}p{\dimexpr0.25\linewidth-10pt\relax}@{\hspace{10pt}}>{\raggedleft\arraybackslash}p{\dimexpr0.25\linewidth-10pt\relax}@{}}
-\hline
-\textbf{Serwis} & \textbf{18–24 lata (w \%)} & \textbf{Ogół (w \%)} \\
-\hline
-YouTube & 84 & 71 \\
-Facebook i Messenger & 82 & 87 \\
-Instagram & 78 & 44 \\
-TikTok & 68 & 31 \\
-Snapchat & 32 & 8 \\
-X (dawniej Twitter) & 26 & 15 \\
-\hline
-\end{tabularx}
-\vspace{4pt}
-
-\figuresource{Źródło: opracowanie własne na podstawie: Centrum Badania Opinii Społecznej. (2026). \textit{Jak korzystamy z mediów społecznościowych?} (Komunikat z badań nr 86/2026, s. 3–4). Odsetki dotyczą dorosłych korzystających z mediów społecznościowych. Można było wskazać kilka odpowiedzi.}
-
-\figureend
+Wspólną cechą młodych pozostaje codzienna obecność w sieci. Z internetu korzystają w Polsce praktycznie wszyscy młodzi i prawie każdy robi to codziennie (GUS i Urząd Statystyczny w Krakowie, 2025, s. 46). Niemal równie powszechne są wśród nich media społecznościowe. W czerwcu 2026 r. korzystało z nich 97% osób w wieku 18–24 lat, podczas gdy wśród wszystkich dorosłych 63% (Centrum Badania Opinii Społecznej [CBOS], 2026, s. 1–2). Wielu młodych spędza w nich kilka godzin dziennie (CBOS, 2026, s. 15). Najpopularniejszym serwisem jest wśród nich YouTube, ale od ogółu użytkowników najbardziej odróżniają ich Instagram, z którego korzysta 78% młodych i 44% ogółu, oraz TikTok (odpowiednio 68% i 31%) (CBOS, 2026, s. 3–4).
 
 W serwisach, w których młodzi spędzają tyle czasu, trafiają również na informacje o filmach. W amerykańskim badaniu, które w styczniu 2026 r. przeprowadziła firma Fandango, widzowie kinowi z pokolenia Z i milenialsi wskazali media społecznościowe jako główne miejsce odkrywania filmów (Fandango, 2026, s. 2–3). W Polsce 74% dorosłych użytkowników TikToka przyznało, że to rekomendacje i treści z internetu podpowiadają im, jaki film lub serial obejrzeć (Millennium Docs Against Gravity, 2025). Badanie to przeprowadził jednak TikTok wspólnie z festiwalem filmowym, a opublikowane wyniki nie pokazują osobno pokolenia Z.
 
